@@ -1,0 +1,26 @@
+# Node dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# Python environment and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Databases
+backend/footprint.db
+backend/test_footprint.db
+backend/instance/
+
+# Local env files
+.env
+.env.local
+.env.production
+.env.development
